@@ -1,0 +1,1272 @@
+    (eBook PDF) Concepts of Database Management 10th
+                  Edition pdf download
+
+
+
+          https://ebooksecure.com/product/ebook-pdf-concepts-of-database-
+                              management-10th-edition/
+
+
+
+
+Download more ebook instantly today - get yours now at ebooksecure.com
+     Recommended digital products (PDF, EPUB, MOBI) that
+       you can download immediately if you are interested.
+
+
+
+
+Concepts of database management 10th Edition Lisa
+Friedrichsen - eBook PDF
+
+https://ebooksecure.com/download/concepts-of-database-management-
+ebook-pdf/
+
+ebooksecure.com
+
+
+(eBook PDF) Concepts of Database Management , 9th Edition
+Joy L. Starks
+
+https://ebooksecure.com/product/ebook-pdf-concepts-of-database-
+management-9th-edition-joy-l-starks/
+
+ebooksecure.com
+
+
+Database Concepts 8th Edition (eBook PDF)
+
+
+https://ebooksecure.com/product/database-concepts-8th-edition-ebook-
+pdf/
+
+ebooksecure.com
+
+
+(eBook PDF) Stress Analysis ENB311 (Custom Edition)
+
+
+https://ebooksecure.com/product/ebook-pdf-stress-analysis-
+enb311-custom-edition/
+
+ebooksecure.com
+Employee Training and Development, 9e ISE 9th/ISE Edition
+Raymond Noe - eBook PDF
+
+https://ebooksecure.com/download/employee-training-and-
+development-9e-ise-ebook-pdf/
+
+ebooksecure.com
+
+
+Waves and Thermodynamics for JEE (Advanced) 3rd Edition B.
+M. Sharma - eBook PDF
+
+https://ebooksecure.com/download/waves-and-thermodynamics-for-jee-
+advanced-ebook-pdf/
+
+ebooksecure.com
+
+
+(eBook PDF) Systems Architecture 7th Edition by Stephen D.
+Burd
+
+https://ebooksecure.com/product/ebook-pdf-systems-architecture-7th-
+edition-by-stephen-d-burd/
+
+ebooksecure.com
+
+
+(eBook PDF) Fundamentals of Phonetics: A Practical Guide
+for Students 5th Edition
+
+https://ebooksecure.com/product/ebook-pdf-fundamentals-of-phonetics-a-
+practical-guide-for-students-5th-edition/
+
+ebooksecure.com
+
+
+(eBook PDF) The Legal and Regulatory Environment of
+Business 17th Edition
+
+https://ebooksecure.com/product/ebook-pdf-the-legal-and-regulatory-
+environment-of-business-17th-edition/
+
+ebooksecure.com
+(eBook PDF) Essay Essentials with Readings Canadian
+Edition by Rhonda Dynes
+
+https://ebooksecure.com/product/ebook-pdf-essay-essentials-with-
+readings-canadian-edition-by-rhonda-dynes/
+
+ebooksecure.com
+    Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+                                                                                                                                                                              C ontents
+
+Preface                                                                                                                                                                                                                                xv
+
+Module 1
+Introduction to Database Management                                                                                                                                                                                                      1
+      Introduction1
+      JC Consulting Company Background                                     1
+      Selecting a Database Solution                                        4
+         Defining Database Terminology                                     4
+      Storing Data                                                         5
+      Identifying Database Management Systems                             11
+      Advantages of a Properly Designed Relational Database               14
+         Key Factors for a Healthy Relational Database                    15
+      Big Data                                                            16
+      Preparing for a Career in Database Administration and Data Analysis 16
+      Introduction to the Pitt Fitness Database Case                      16
+      Introduction to the Sports Physical Therapy Database Case           20
+      Summary24
+      Key Terms                                                           24
+      Module Review Questions                                             25
+         Problems25
+         Critical Thinking Questions                                      26
+      JC Consulting Case Exercises                                        26
+         Problems26
+         Critical Thinking Questions                                      27
+      Pitt Fitness Case Exercises                                         27
+         Problems27
+         Critical Thinking Questions                                      29
+      Sports Physical Therapy Case Exercises                              29
+         Problems29
+         Critical Thinking Questions                                      30
+
+Module 2
+The Relational Model: Introduction, QBE, and Relational Algebra                                                                                                                                                                       31
+      Introduction31
+      Examining Relational Databases                     31
+         Relational Database Shorthand                   35
+      Creating Simple Queries and Using Query-By-Example 36
+         Selecting Fields and Running the Query          37
+         Saving and Using Queries                        38
+      Using Simple Criteria                              40
+         Parameter Queries                               41
+         Comparison Operators                            42
+      Using Compound Criteria                            42
+      Creating Computed Fields                           46
+      Summarizing with Aggregate Functions and Grouping  49
+      Sorting Records                                    52
+         Sorting on Multiple Keys                        54
+      Joining Tables                                     56
+         Joining Multiple Tables                         60
+      Using an Update Query                              62
+      Using a Delete Query                               63
+      Using a Make-Table Query                           64
+    Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+       Contents
+
+             Optimizing Queries                               65
+viii
+             Examining Relational Algebra                     65
+                Selection66
+                Projection66
+                Joining67
+                Union69
+                Intersection70
+                Difference70
+                Product71
+                Division71
+             Summary72
+             Key Terms                                        73
+             Module Review Questions                          74
+                Problems74
+                Critical Thinking Questions                   75
+             JC Consulting Case Exercises: QBE                76
+                Problems76
+                Critical Thinking Questions                   77
+             JC Consulting Case Exercises: Relational Algebra 77
+                Problems77
+             Pitt Fitness Case Exercises                      79
+                Problems79
+                Critical Thinking Questions                   80
+             Sports Physical Therapy Case Exercises           81
+                Problems81
+                Critical Thinking Questions                   82
+
+       Module 3
+       The Relational Model: SQL                                                                                                                                                                                                             83
+             Introduction83
+             Getting Started with SQL                               84
+                Opening an SQL Query Window in Access               84
+                Changing the Font and Font Size in SQL View         85
+             Creating a Table                                       85
+                Naming Conventions                                  85
+                Data Types                                          86
+             Selecting Data                                         88
+                Numeric Criteria                                    90
+                Text Criteria                                       91
+                Date Criteria                                       93
+                Comparing Two Fields                                94
+                Saving SQL Queries                                  94
+             Using Compound Conditions: AND Criteria                95
+             Using Compound Conditions: OR Criteria                 95
+             Using the BETWEEN Operator                             96
+             Using the NOT Operator                                 98
+             Creating Calculated Fields                             99
+             Using Wildcards and the LIKE Operator                 101
+             Using the IN Operator                                 102
+             Sorting Records                                       102
+                Sorting on Multiple Fields                         103
+             Using Aggregate Functions                             104
+             Grouping Records                                      105
+                Limiting Records with the HAVING clause            107
+             Writing Subqueries                                    108
+             Joining Tables with the WHERE Clause                  109
+                Joining More Than Two Tables with the WHERE Clause 111
+             Using the UNION Operator                              112
+
+           Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+       Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+                                                                                                                                                                                                                            Contents ﻿
+
+      Updating Values with the SQL UPDATE Command    113
+                                                                                                                                                                                                                                                 ix
+      Inserting a Record with the SQL INSERT Command 114
+      Deleting Records with the SQL DELETE Command   116
+      Saving Query Results as a Table                117
+      Developing Career Skills: SQL                  118
+         Accessing Free SQL Tutorials                118
+      Summary119
+      Key Terms                                      120
+      Module Review Questions                        120
+         Problems120
+         Critical Thinking Question                  122
+      JC Consulting Case Exercises                   122
+         Problems122
+         Critical Thinking Questions                 124
+      Pitt Fitness Case Exercises                    124
+         Problems124
+         Critical Thinking Questions                 126
+      Sports Physical Therapy Case Exercises         126
+         Problems126
+         Critical Thinking Questions                 129
+
+Module 4
+The Relational Model: Advanced Topics                                                                                                                                                                                              131
+      Introduction131
+      Creating and Using Views                          131
+      Using Indexes                                     134
+      Examining Database Security Features              137
+         Preventing Unauthorized Access                 138
+         Safely Distributing Information                139
+         Providing Physical Security                    139
+      Enforcing Integrity Rules                         139
+         Entity Integrity                               139
+         Referential Integrity                          140
+         Cascade Options                                142
+         Legal-Values Integrity                         143
+      Changing the Structure of a Relational Database   144
+         Adding a New Field to a Table                  144
+         Modifying Field Properties                     145
+         Deleting a Field                               146
+         Deleting a Table                               146
+      Using SQL JOIN Commands                           147
+         LEFT Joins                                     149
+         RIGHT Joins                                    150
+         Applying Referential Integrity: Error Messages 152
+         Applying Referential Integrity: Null Values    153
+      Using the System Catalog                          153
+      Using Stored Procedures and Triggers              154
+         Triggers154
+      Career Skills: Database Administrators            157
+      Summary158
+      Key Terms                                         159
+      Module Review Questions                           159
+         Problems159
+         Critical Thinking Question                     161
+      JC Consulting Case Exercises                      161
+         Problems161
+         Critical Thinking Questions                    162
+
+
+    Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+    Contents
+
+          Pitt Fitness Case Exercises            162
+x
+             Problems162
+             Critical Thinking Questions         164
+          Sports Physical Therapy Case Exercises 164
+             Problems164
+             Critical Thinking Questions         166
+
+    Module 5
+    Database Design: Normalization                                                                                                                                                                                                     167
+          Introduction167
+          Case Study: Faculty/Student Advising Assignments      167
+          Data Modification Anomalies                           168
+          Functional Dependence                                 170
+          Keys171
+          First Normal Form                                     171
+          Atomic Values                                         173
+             Breaking Out Atomic Values Using Query Design View 173
+             Creating a Blank Database with Access              174
+             Importing Excel Data into an Access Database       174
+          Algorithms175
+          Creating Fields                                       178
+             Creating New Fields in Table Design View           178
+          Updating Fields                                       179
+             Updating Field Values Using Query Design View      179
+          Creating the 1NF Table                                181
+             Creating a New Table in Query Design View          181
+          Using Atomic Values for Quantities                    183
+          Finding Duplicate Records                             184
+             Finding Duplicate Records in Query Design View     184
+          Second Normal Form                                    186
+          Benefits of Normalization                             190
+          Third Normal Form                                     190
+          Fourth Normal Form                                    191
+             Creating Lookup Tables in Query Design View        192
+          Beyond Fourth Normal Form                             194
+          Summary                                               196
+          Key Terms                                             196
+          Module Review Questions                               197
+             Problems197
+             Critical Thinking Questions                        198
+          JC Consulting Case Exercises                          198
+             Problems198
+             Critical Thinking Questions                        199
+          Pitt Fitness Case Exercises                           200
+             Problems200
+             Critical Thinking Questions                        202
+          Sports Physical Therapy Case Exercises                202
+             Problems202
+             Critical Thinking Questions                        205
+
+    Module 6
+    Database Design: Relationships                                                                                                                                                                                                     207
+          Introduction207
+          User Views                               208
+          Documenting a Relational Database Design 209
+             Database Design Language (DBDL)       209
+          Setting Keys and Indexes                 211
+
+
+        Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+    Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+                                                                                                                                                                                                                            Contents ﻿
+
+      Entity-Relationship (E-R) Diagrams                             213
+                                                                                                                                                                                                                                                 xi
+         Crow’s Foot Notation                                        214
+         Microsoft Access E-R Diagram in the Relationships window    215
+      The Entity-Relationship Model (ERM)                            217
+      Exploring One-to-Many Relationships in Access                  220
+         Table Datasheet View                                        220
+         Subdatasheets221
+         Lookup Properties                                           222
+         Subforms225
+      Working with One-to-Many Relationships in Query Datasheet View 225
+      Other Relationship Types                                       229
+         One-to-One Relationships                                    229
+         Many-to-Many Relationships                                  232
+      Summary235
+      Key Terms                                                      235
+      Module Review Questions                                        236
+         Problems236
+         Critical Thinking Questions                                 237
+      JC Consulting Case Exercises                                   237
+         Problems237
+         Critical Thinking Questions                                 238
+      Pitt Fitness Case Exercises                                    238
+         Problems238
+         Critical Thinking Questions                                 239
+      Sports Physical Therapy Case Exercises                         239
+         Problems239
+         Critical Thinking Questions                                 240
+
+Module 7
+Database Management Systems Processes and Services                                                                                                                                                                                 241
+      Introduction241
+      Create, Read, Update, and Delete Data                           242
+      Provide Catalog Services                                        243
+         Catalog Services in Microsoft Access                         243
+         Catalog Services in Enterprise Database Management Systems   244
+      Support Concurrent Updates                                      244
+         Concurrent Updates in Microsoft Access                       244
+         Concurrent Updates in Enterprise Database Management Systems 245
+      Recover Data                                                    246
+         Recovering Data in Microsoft Access                          246
+         Recovering Data in Enterprise Database Management Systems    247
+         Forward Recovery                                             248
+         Backward Recovery                                            249
+      Provide Security Services                                       250
+         Encryption250
+         Authentication250
+         Authorization250
+         Views250
+         Privacy250
+      Provide Data Integrity Features                                 251
+      Support Data Independence                                       252
+         Adding a Field                                               252
+         Changing the Property of a Field                             252
+         Managing Indexes                                             252
+         Changing the Name of a Field, Table, or View                 252
+         Adding or Changing a Relationship                            252
+      Support Data Replication                                        253
+      Summary254
+      Key Terms                                                       254
+    Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+      Contents
+
+            Module Review Questions                255
+xii
+               Problems255
+               Critical Thinking Questions         256
+            JC Consulting Case Exercises           256
+               Problems256
+               Critical Thinking Questions         257
+            Pitt Fitness Case Exercises            257
+               Problems257
+               Critical Thinking Questions         259
+            Sports Physical Therapy Case Exercises 259
+               Problems259
+               Critical Thinking Questions         260
+
+      Module 8
+      Database Industry Careers                                                                                                                                                                                                          261
+            Introduction261
+            Careers in the Database Industry            261
+            Role of a Database Administrator            262
+               Duties and Responsibilities of a DBA     262
+            Database Policy Formulation and Enforcement 263
+               Access Privileges                        263
+               Security264
+               Disaster Planning                        264
+               Archiving265
+            Database Technical Functions                266
+               Database Design                          266
+               SQL and Views                            266
+               Testing267
+               Performance Tuning                       267
+               DBMS Maintenance                         267
+            Database Administrative Functions           268
+               Data Dictionary Management               268
+               Training268
+            Professionals Reporting to the DBA          268
+            Responsibilities of a Data Analyst          270
+            Responsibilities of a Data Scientist        270
+            Database Industry Certifications            271
+            Summary274
+            Key Terms                                   274
+            Module Review Questions                     275
+               Problems275
+               Critical Thinking Questions              276
+            JC Consulting Case Exercises                276
+               Problems276
+               Critical Thinking Questions              276
+            Pitt Fitness Case Exercises                 277
+               Problems277
+               Critical Thinking Questions              278
+            Sports Physical Therapy Case Exercises      278
+               Problems278
+               Critical Thinking Questions              279
+
+      Module 9
+      Database Industry Trends                                                                                                                                                                                                           281
+            Introduction281
+            Database Architectures        281
+               Centralized Approach       281
+               Cloud Computing            283
+            Personal Computer Revolution  284
+          Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+      Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+                                                                                                                                                                                                                            Contents ﻿
+
+      Client/Server Architecture                                   286
+                                                                                                                                                                                                                                                 xiii
+         Access and Client/Server Architecture                     286
+         Three-Tier Client/Server Architecture                     287
+      Data Warehouses                                              289
+         Online Analytical Processing (OLAP)                       289
+         Codd’s Rules for OLAP Systems                             292
+         Current OLAP Vendors                                      292
+      Distributed Databases                                        293
+         Rules for Distributed Databases                           293
+         Summary of Current Database Architecture Implementations  293
+      Selecting a Relational Database System                       294
+         Software Solution Stacks                                  297
+      NoSQL Database Management Systems                            299
+      Object-Oriented Database Management Systems                  300
+         Rules for Object-Oriented Database Management Systems     301
+      Big Data                                                     302
+         Google Analytics                                          302
+      Data Formats                                                 303
+         XML304
+         JSON306
+      Data Visualization Tools                                     307
+         Visualization Tools in Microsoft Excel                    307
+         Microsoft Power BI                                        309
+         Tableau309
+      Summary311
+      Key Terms                                                    311
+      Module Review Questions                                      313
+         Problems313
+         Critical Thinking Questions                               314
+      JC Consulting Case Exercises                                 314
+         Problems314
+         Critical Thinking                                         315
+      Pitt Fitness Case Exercises                                  315
+         Problems315
+         Critical Thinking Questions                               316
+      Sports Physical Therapy Case Exercises                       317
+         Problems317
+         Critical Thinking Questions                               318
+
+Appendix A
+Comprehensive Design Example: Douglas College                                                                                                                                                                                      319
+      Douglas College Requirements             319
+         General Description                   319
+      Report Requirements                      319
+      Update (Transaction) Requirements        323
+      Douglas College Information-Level Design 323
+      Final Information-Level Design           340
+      Exercises341
+
+Appendix B
+SQL Reference                                                                                                                                                                                                                      349
+      Alter Table                               349
+      Column or Expression List (Select Clause) 349
+         Computed Fields                        350
+         Functions350
+      Conditions350
+         Simple Conditions                      350
+         Compound Conditions                    350
+    Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+      Contents
+
+               BETWEEN Conditions 351
+xiv
+               LIKE Conditions    351
+               IN Conditions      351
+            CREATE INDEX          351
+            CREATE TABLE          352
+            CREATE VIEW           352
+            DATA TYPES            353
+            DELETE ROWS           353
+            DROP INDEX            354
+            DROP TABLE            354
+            GRANT354
+            INSERT354
+            INTEGRITY355
+            JOIN355
+            REVOKE356
+            SELECT356
+            SELECT INTO           357
+            SUBQUERIES357
+            UNION358
+            UPDATE358
+
+      Appendix C
+      FAQ Reference                                                                                                                                                                                                                      359
+
+      Appendix D
+      Introduction To MysqL                                                                                                                                                                                                              361
+            Introduction361
+            Downloading and Installing Mysql361
+            Running Mysql Workbench and Connecting to Mysql Server 365
+            Opening an Sql File In Mysql Workbench                 366
+            Running an Sql Script in Mysql Workbench               367
+            Refreshing Schemas in Mysql Workbench                  367
+            Viewing Table Data in Mysql Workbench                  367
+            Writing Sql in Mysql Workbench                         368
+            Practicing With Mysql Workbench                        369
+            Summary370
+            Key Terms                                              370
+
+      Appendix E
+      A Systems Analysis Approach to Information-Level Requirements                                                                                                                                                                      371
+            Introduction371
+            Information Systems                                   371
+            System Requirement Categories                         372
+               Output Requirements                                372
+               Input Requirements                                 372
+               Processing Requirements                            373
+               Technical and Constraining Requirements            373
+            Determining System Requirements                       373
+               Interviews373
+               Questionnaires374
+               Document Collection                                374
+               Observation374
+               Research374
+            Transitioning From Systems Analysis to Systems Design 374
+            Key Terms                                             375
+            Critical Thinking Questions                           375
+
+      Glossary377
+      Index                                                                                                                                                                                                                              391
+          Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+      Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+                                                                                                                                                                                       P r eface
+
+ABOUT THIS BOOK
+This book is intended for anyone who is interested in the database industry. As a textbook, it is appropriate
+for business and computer science students in an introductory database concepts course. Traditional database
+concepts such as data normalization, table relationships, and SQL are thoroughly covered. Emerging database
+concepts and trends are explained using realistic, current, and practical examples. Anyone who is currently
+managing or using an existing database will find the book helpful, given that it describes database best
+practices and how to create and leverage the benefits of a healthy database. Anyone wanting to enter the
+database industry will enjoy the book given that both traditional and new careers in the field are carefully
+explored.
+     This book assumes that students have some familiarity with computers such as solid Microsoft Office and
+file and folder management skills. Students do not need to have a background in programming, only a desire
+and curiosity to learn about how to harness the power of databases.
+
+
+CHANGES TO THE TENTH EDITION
+The Tenth Edition includes the following new features and content:
+                   •        Full-color screen shots using Access 2019.
+                   •        Extensive coverage of the relational model, including hands-on exercises that guide students
+                            through the data ­normalization process, how to build relationships, how to query a database
+                            using a QBE tool, and how to write SQL (Structured Query Language) to create, update, and
+                            select data from a relational database.
+                   •        Hands-on exercises for creating and using Microsoft Access data macros to accomplish the simi-
+                            lar functionality to SQL triggers.
+                   •        A new module on careers for those interested in database administration, data analysis, data sci-
+                            ence, and other related careers in the database industry.
+                   •        General information about current trends in database management systems, including the man-
+                            agement of “big data,” object-oriented database management systems, NoSQL systems, data-
+                            driven web apps, and popular software application stacks.
+                   •        A new case study, JC Consulting, a web development and data consulting company, used to illus-
+                            trate skills within each module.
+                   •        An updated end-of-module case study, Pitt Fitness.
+                   •        Updated exercises for Sports Physical Therapy, the second end-of-module case study.
+                   •        New critical-thinking questions and exercises that reinforce problem-solving and analytical skills.
+                   •        New data files if using MySQL with the database cases.
+                   •        An updated appendix to guide users through the installation of MySQL.
+
+
+MindTap Features
+
+                   •        Integration with SAM and SAM projects, Cengage’s leading-edge, hands-on skills assessment
+                            management system. These activities provide auto-grading and feedback of students’ mastery of
+                            Microsoft Access.
+                   •        Module quiz evaluates students’ understanding of foundational database concepts in each
+                            module.
+                   •        Quick Lesson concept videos dig deeper into database concepts and innovations to improve stu-
+                            dents’ comprehension.
+                   •        Candid Career videos highlight database and data-focused career paths to inform students of var-
+                            ious careers and ways to apply their database skills.
+
+
+
+
+    Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+      Preface
+
+
+xvi   ORGANIZATION OF THE TEXTBOOK AND KEY FEATURES
+      Updated Case Studies
+      Module 1 covers essential database terminology and examines the benefits of and key factors for a healthy
+      relational database system. It also introduces the JC Consulting, Pitt Fitness, and Sports Physical Therapy
+      case studies and databases that are used throughout the textbook and end-of-module exercises.
+
+      Detailed Coverage of the Relational Model, Query-By-Example (QBE), and SQL
+      Module 2 includes in-depth, hands-on exercises to select and summarize data from a relational database using
+      Access’s QBE (Query By Example), Query Design View. Module 2 also covers relational algebra, foundational
+      information for SQL. Module 3 is an in-depth look at selecting and summarizing data with SQL. Module 4
+      covers advanced topics for the relational model such as indexes, data integrity, security, inner and outer joins,
+      triggers, and data macros.
+
+      Normalization Coverage
+      Module 5 dives into the data normalization process, taking a new list of nonnormalized data from first to
+      second to third (Boyce-Codd normal form) to fourth normal form using hands-on exercises. The module
+      describes the update anomalies associated with lower normal forms. Access queries and tools are used to take
+      the data through the normalization process. Access is used to create new, normalized tables, data is analyzed
+      and updated, fields and data types are properly defined, primary and foreign key fields are created, and lookup
+      tables are created.
+
+      Database Design
+      Module 6 continues the process of building a healthy relational database by focusing on table relationships,
+      again using hands-on exercises to illustrate the concepts. Database Design Language (DBDL), E-R diagrams,
+      and entity-relationship models are all used to document and implement one-to-many relationships between
+      the tables of data that were properly normalized in Module 5.
+
+      Functions Provided by a Database Management System
+      Module 7 covers traditional database management processes and concerns such as the data recovery
+      processes, security issues, data integrity and concurrency issues, data replication, and database
+      documentation features.
+
+      Careers in the Database Industry
+      Module 8 explores the jobs and careers in the database industry starting with the traditional career of a
+      database administrator (DBA), as well as the emerging areas of data analysts and data scientists. Valuable
+      educational credentials and industry certifications are identified.
+
+      Trends
+      Module 9 compares and contrasts historical mainframe database management systems with current
+      data management trends such as distributed database management systems, client/server systems, data
+      warehouses, object-oriented database management systems, web access to databases, XML, and JSON.
+
+
+      Teaching Tools
+      When this book is used in an academic setting, instructors may obtain the following teaching tools from
+      Cengage Learning through their sales representative or by visiting www.cengage.com:
+                         •        Instructor’s Manual. The Instructor’s Manual includes suggestions and strategies for using this
+                                  text. It includes many ideas for classroom activities and graded projects.
+                                      For instructors who want to use an Access text as a companion to the Tenth Edition,
+                                  ­consider Microsoft Access 2019: Comprehensive by Friedrichsen, also published by Cengage.
+
+
+
+
+          Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+      Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+                                                                                                                                                                                                                              Preface﻿
+
+                   •        Data and Solution Files. Data and solution files are available at www.cengage.com. Data files
+                                                                                                                                                                                                                                                 xvii
+                            consist of copies of the JC Consulting, Pitt Fitness, and Sports Physical Therapy databases that
+                            are usable in Access 2010, Access 2013, Access 2016, Access 2019, and script files to create the
+                            tables and data in these databases in other systems, such MySQL.
+                   •        PowerPoint Presentations. Microsoft PowerPoint slides are included for each module as a t­ eaching
+                            aid for classroom presentations, to make available to students on a network for module review, or to
+                            be printed for classroom distribution. Instructors can add their own slides for ­additional topics they
+                            introduce to the class. The presentations are available at www.cengagebrain.com.
+         Cengage Learning Testing Powered by Cognero is a flexible, online system that allows you to:
+                   •        author, edit, and manage test bank content from multiple Cengage Learning solutions
+                   •        create multiple test versions in an instant
+                   •        deliver tests from your LMS, your classroom, or wherever you want
+
+
+GENERAL NOTES TO THE STUDENT
+Within each major section, special questions or “Your Turn” exercises have been embedded. Sometimes the
+purpose of these exercises is to ensure that you understand crucial material before you proceed. In other
+cases, the questions are designed to stretch your understanding into real world application of the concepts.
+Read the question or exercise, try to answer the question or complete the exercise on your own, and then
+compare your work against the answer that is provided.
+     You also will find complementary SAM projects in MindTap, which allow you to apply the concepts
+learned in a meaningful hands-on project. These critical thinking exercises help you solidify the process and
+well as solve the problem.
+     The end-of-module material consists of a summary, a list of key terms, review questions, and exercises
+for the JC Consulting, Pitt Fitness, and Sports Physical Therapy databases. The summary briefly describes the
+material covered in the module. The review questions require you to recall and apply the important material
+in the module. Review questions and exercises include critical-thinking questions to challenge your problem-
+solving and analytical skills.
+
+
+ACKNOWLEDGMENTS
+We would like to acknowledge all of the talented professionals who made contributions during the creation
+of this book. We also want to thank those professors and students who use this book to teach and learn. Stay
+curious!
+
+
+
+
+    Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+    Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+Module                          1
+Introduction to Database
+Management
+     L E ARN I NG O B J E CT I V E S
+
+     •       Examine JC Consulting (JCC), the company used for many of the examples throughout the text
+     •       Define basic database terminology
+     •       Describe database management systems (DBMSs)
+     •       Explain the advantages and key factors for a healthy relational database system
+     •       Prepare for a career in database administration
+     •       Review Pitt Fitness, a company used in a case that appears at the end of each module
+     •       Review Sports Physical Therapy, a company used in another case that appears at the end of
+             each module
+
+
+
+
+Introduction
+In this module, you will examine the requirements of JC Consulting (JCC), a company that will be used
+in many examples in this text. You will learn how JCC initially stored its data, what problems employees
+encountered with that storage method, and why management decided to employ a database management
+system (DBMS). You will also study the basic terminology and concepts of relational databases, database
+management systems, and big data. You will learn the advantages and key factors of a properly designed
+relational database. Finally, you will examine the database requirements for Pitt Fitness and Sports Physical
+Therapy, the companies featured in the cases that appear at the end of each module.
+
+
+JC Consulting Company Background
+JC Consulting (JCC) is a digital development and consulting business. The founder, Jacqueline Cabrero,
+started the business in the mid-1990s when the Internet became publicly available. Jacqueline grew the
+business from a sole proprietorship that built static webpages for small businesses to a firm with more than
+20 employees. JCC’s services range from building websites and web apps to back-end database conversions
+and programming.
+     Initially, Jacqueline kept track of her clients and project bids in a spreadsheet. As the company grew, she
+used a homegrown project estimator program to bid new projects. Jacqueline has now determined that the
+company’s recent growth means it is no longer feasible to use those programs to maintain its data.
+     What led JCC to this decision? One of the company’s spreadsheets, shown in Figure 1-1, displays project
+estimates, and illustrates JCC’s problems with the spreadsheet approach. For each estimate, the spreadsheet
+displays the number and name of the client, the project estimate number and date, the task ID, a description
+of the task, and a quoted price for that task. Tri-Lakes Realtors received two different project estimates
+(ProjectIDs 1 and 31). In the first project estimate, Tri-Lakes Realtors needed general help to establish online
+goals. In the second estimate, the agency needed help with relational database design and data conversion.
+The result was seven lines in the spreadsheet, two project estimate numbers, and several task IDs.
+
+
+
+
+    Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+    Module 1
+
+
+2
+
+
+
+
+                                                                                         ­ProjectID 1
+                                                                                        has two tasks
+
+
+
+
+               Tri-Lakes
+               Realtors
+
+
+
+
+                                                                                     ­ProjectID 31
+                                                                                     has five tasks
+
+
+
+
+    FIGURE 1-1                  Project estimates spreadsheet
+
+
+
+        Data redundancy is one problem that employees have with the project estimates spreadsheet. Data
+    redundancy, sometimes shortened to redundancy, is the duplication of data, or the storing of the same data
+    in more than one place. In the project estimates spreadsheet, redundancy occurs in the ClientName column
+    because the name of a client is listed for each line item in each project estimate. Redundancy also occurs in
+    other columns, such as in the ProjectID column when a project has more than one task, or in the TaskID and
+    Description columns when two projects contain the same tasks.
+
+
+
+          Q & A 1-1
+
+          Question: What problems does redundancy cause?
+          Answer: Redundant data yields a higher frequency of data errors and inconsistencies, which in turn leads
+          to poorer decision making. For example, if you entered “Tri-Lakes Realtors” and “Tri Lakes Realtors” on
+          separate rows in the ClientName column, you would be unsure about the correct version of this client’s name.
+          Summarized data about this client would not be complete or correct given the client would be misinterpreted
+          as two different companies because of the two different spellings.
+               When you need to change data, redundancy also makes your changes more cumbersome and time-
+          consuming. For example, to change a client’s name, you would need to update it in each row where it appears.
+          Even if you use a global find-and-replace feature, multiple changes require more editing time than updating
+          the client name in one location.
+               Finally, while storage space is relatively inexpensive, redundancy wastes space because you’re storing
+          the same data in multiple places. This extra space results in larger spreadsheets that require more space in
+          memory and storage. Larger-than-necessary files also take longer to save and open.
+
+
+
+        Difficulty accessing related data is another problem that employees at JCC encounter with their
+    spreadsheets. For example, if you want to see a client’s address, you must open and search another
+    spreadsheet that contains this data because the client’s address is not currently stored in the project estimates
+    spreadsheet.
+        Spreadsheets also have limited security features to protect data from being accessed by unauthorized
+    users. In addition, a spreadsheet’s data-sharing features prevent multiple employees from updating data
+    in one spreadsheet at the same time. Finally, if JCC estimates continue to increase at their planned rate,
+
+
+        Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+    Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+                                                                                                                                                                    Introduction to Database Management
+
+spreadsheets have inherent size limitations that will eventually force the company to split the project
+                                                                                                                                                                                                                                                 3
+estimates into multiple spreadsheets. Splitting the project estimates into more than one spreadsheet would
+create further redundancy, data organization, and reporting problems. For these reasons, JCC decided to
+replace the estimating spreadsheet with a database, a collection of data organized in a manner that allows
+access, retrieval, and use of that data.
+    After making the decision, management has determined that JCC must maintain the following
+information about its employees, clients, tasks, and project estimates:
+                   •        For employees: Employee ID, last name, first name, hire date, title, and salary
+                   •        For clients: Client ID, name, address, and government status
+                   •        For projects: Project ID, start date, task IDs, task descriptions, costs, project notes, and task
+                            notes
+         Figure 1-2 shows a sample project estimate.
+
+
+
+
+                                                                                              ProjectID 31                                                                    5 tasks
+
+
+                                                                                                                                                                                Total
+
+
+FIGURE 1-2                  Sample project estimate
+
+
+                   •        The top of the estimate contains the company name, JC Consulting, the words “Project
+                            ­Estimate,” and company contact information.
+                   •         The body of the estimate contains the name of the client for which the project estimate has been
+                             created, a brief description of the project, the project ID, an estimated project start date, and one or
+                             more line items. Each line item contains a task description and the estimated price for that task.
+                   •         The bottom of the estimate contains the total estimated price for the project.
+         Internally, JCC also must store the following items for each client’s estimate:
+                   •        For each project estimate, JCC must store the client’s address as well as the employee assigned
+                            as the project leader for the project.
+                   •        For each task line item, JCC not only stores the project ID but also the task ID, the estimated
+                            completion date for that task, and task notes. If the task is considered complex or risky, a factor
+                            is applied to increase the estimate. The task description and task category (coding, meeting,
+                            planning, and so forth) are also stored for each task.
+                   •        The overall project estimate total is not stored. Instead, the total is calculated whenever a project
+                            estimate is printed or displayed on the screen.
+     The problem facing JCC is common to many businesses and individuals that need to store and retrieve
+data in an efficient and organized way. JCC is interested in several areas of information such as employees,
+clients, estimates, and tasks. A school is interested in students, faculty, and classes; a real estate agency is
+interested in clients, houses, and agents; a distributor is interested in customers, orders, and inventory; and a
+car dealership is interested in clients, vehicles, and manufacturers.
+     The difficult question is not how to manage single categories or lists of information, but how to manage
+the lists of data and the relationships between the lists. For example, besides being interested in client and
+project estimate information, JCC also wants to know which clients have received more than one project
+estimate. The company wants to know which employees are assigned as the lead to which projects and which
+tasks are most commonly added to which projects.
+
+
+    Copyright 2021 Cengage Learning. All Rights Reserved. May not be copied, scanned, or duplicated, in whole or in part. Due to electronic rights, some third party content may be suppressed from the eBook and/or eChapter(s).
+Editorial review has deemed that any suppressed content does not materially affect the overall learning experience. Cengage Learning reserves the right to remove additional content at any time if subsequent rights restrictions require it.
+Another Random Scribd Document
+     with Unrelated Content
+           ‫دالث بر ‪ 7‬برجبهبی درزی به ‪ 9‬ی اس وار ج چ و توز غروش ورمك‬
+‫اوزره باز زین ‪ ۲‬ایتسه جاب وشمرطار معتبر او لور ‪ ( ۱ 1‬فصل انی ) ‪ ۱ 6‬حبار‬
+‫روبت حعندهدر ( ‪ ¥0 ۱‬ماده ‪ 1‬مستاجر امون خیار ریت وآردر‪ ۸ . .‬ماده نها خو‬
+‫‏ کورمدن رعشازی اسلعار اه کو ر‪ ES‬را ری منافعكڭ رو دی ‪ ۵ ۱ 0‬ماده ‪1‬‬
+‫تخیر او لور ‪ ۰۱۰‬اة ‪ 4‬مقدما کورمش او لدیقی بر و أ اسه اسه او طالده حبر‬
+‫‏ ا ھ رل که عال اختار له دا ی ا او له آیده ا خبار رّوبی واردر ا ‪ €‬ب ‪ o\ ¦۲‬او اور‬
+‫‏ هنت وی لعبر ا ‪ N۱‬کے ‪ 2 3‬رز منهدم ‪> e‬‏ ی ‪ 1 5‬گس جیگ‪C‬‬
+           ‫سوق ‪ 8 7‬رجا ا (‏ پو سر ات هسرن؟ نزن‪۶ ۲ a ۱:4 ۱ e: E: Ce 5‬‬
+‫اوزره درزی هللا بازاراق‪ :‬اولندیغی ‪ [ ۲‬صور ده درزی دیکه جکی حو قه اشالی‬
+‫‏‪ ar‬ی کوردکده و او لور ‪ ۲‬ماده عل ‪ 4‬خلت وله تلف اول ادج سار | ‪ 4‬ا س‬
+‫حص ت سوس ا مرس ‪ 9‬هھ کے رّویت وودر مثالشو قدر قبه عو عك‬
+‫حکردکیی اسالءق | و زره شوقدر توت نس ی و هی عر و سد ماو له او لند‬
+‫‏ جرد ا جر سے ‪ 2‬چم ون خبار‪ ES LE mgt‬قده احبر عوعی کورسنه ر ‪ 2‬ی‬
+‫خبار عب وواه در ( پا ‪ | ۱‬سوم ‪ ۲ ٩ 0 ۱‎007 ۱‬ات | ) رویت وقدر ر فصل الت‬
+‫بعده اولدینی‌کی ابارهده دځ خبار عیب واردر ‪ ۶‬مادم ‪ ۱‬احاره مده ‪ EES‬ا‬
+‫خیاری موجب اوالن عیب منافع مقصوده‌نك ! بالکلیه فوت باخود شحتل او‬
+‫‏ مفال حانه تون تون منهدم اوق ودكرمنك صو | | کسات اله‪ ep‬لسنه سیب‬
+‫ر | چانسی چوک باخود سکنابه ( منفعت متصوده فوت او لدیفندن و خان‌نك‬
+‫‪$‬‏ ‪ 8‬می‪ aaa) Laisa‬مضس برحل منهدم ‪ 0 5 ۳‬ب تحص ی هد جح‬
+           ‫اولق وکرا بار کیر نك صرتی بارهلغق منافع متصوده‌بی ‪ ۲‬اخالل اا و‬
+‫نار احاره‌ده حہاری مو حب او الن ‪ 5‬عیسو ددر ‪ €‬اما خانه نك ا کرو سنه لور‬
+‫‏ ‪ ۱‬کیرمیه جك صور نده ‪ ۳‬دو لك و بار کی له سی اخود قو روغ‪ FE‬وصغوق‬
+‫یکسلك کی منافعی اخالل اجان فصورار ‪ 0‬احاره‌ده خیاری موحب اوالز ‪۵‬‬
+‫ماده منفعتت اسد‪,‬فاسندن مد م مأحو رده بر عبت حادث ‪ ۱ 2‬او اد و فت‬
+‫‏ ی کد اون ره مد ار تسس‪ua 4‬‏ ز ود که ‪ By WT ۳7 ۹ 4۹‬ععدده مو حود در‬
+‫‏ ‪ ¥‬ماده ور ده بر عیب و بر در ‪ ۰‬دبارسه عيدله رار‪Dx‬‏‪ CIA 3 :‬ما‪ 1‬ہے کے‬
+‫اسدفای منهعت آدار بو صورنده اجرتی تماما ویرر و دیارسه احارهیی فح ایار‬
+‫‪ 6۵۱۷ 6‬ماده تار احاره‌یی ف‪-‬خندن مقدم آجر | کر عبب حادی از اه اندر ”ايه‬
+‫‏ ية ماه مرف او لو ا ا دی اک مان او‪ E‬امه لو حسشق قسحی قالساز ‪۰‬‬
+‫له‌ماز ‪ ۸‬ماده منافعی اخالل ادن عيب ‪ 3‬نك ر فعندن متدم مها‬
+          ‫سس یس ‪‎ST $‬رش وس سس تس ‪‎E‬ا‪7 ۱ ۳ 9 / 1 3 ۱ - A 5‬‬
+‫‏ ‪ ۲‬ومد دس ات سس اوه شم‪E a‬‏ سین ‪ 6‬تسب اون‪) san‬یت صسوی‬
+‫‏ ادەن و اکر آجرك غیابنده نی ‪ ۱‬خبر ویریکزین‪ e‬اده‌بلور ‪ ۰‬و کسه ع اسنده‬
+‫فسیز ‪ | | ۶‬ابرم فح ابد ‌ه جك او لور ا آند رل حعدو و و ده | ‪ ۵‬ایدر ادسد کی‬
+‫مور او یوت کا کان ا انشتر اما منافع معصو ذه بالکاہه ووت او لد بچی صور نده‬
+‫اه غبا ده دی شم اده اور وکر ا مح اشدون وک ‪ 3‬سے اکسون در ‪-‬وز کش‬
+‫وکر ماد ده بان او لندبعی او زره اخر فا الزم لب او الز خال تا و مأجور اه‬
+‫مناقچی ا حال ادر ر عل مهد م ‪ 0‬ات شا خر فخ اجاره اده‌یلور ‪ ۰‬فقط آحرا" ‪۲‬‬
+‫‪‎20 EEE ۹: LI E‬ود ‪ ۳‬منت ‪o‬‏‪ RS SAF.‬چ ‪ ۷ 3 TT E‬سره رد م ‪ ۷۳۳‬کے ی‬
+‫‪ 9‬ون حانه‌دن ( > حصو ر ده شم اعسی الزم کاسور لو حس‪ 4‬اک مج بر‬
+‫ی ر ‪ ۱‬و رمسی الزم کاور اما ‪‎5 2‬ار سر چا ‪ mC.‬حیعیو برسه‪ 4‬چا کی احرت‬
+‫تن شون شون مھدم او لدیتی صو ر ده اخرال حضورشه حتاح اولعسز ن‬
+‫مستا جر دح احاره ‪ 6۵۱۹ 0 1 /‬ماده ‪ 0 ۱‬خاهیل‏ ‪ 4 9‬له ی باخود دواری‬
+‫)‪‎oS‬رس ی ‪ E SI SSE‬هدم او لو بده لده‌یلور ‪ ۰‬وهر حالده احرت الزم کاز‬
+            ‫‏ ‪ ۲‬تسس رسیم سس سس ور مس ‪ ۳‬ا سح‪ LL E E ۲۵‬ی »‪۳‬‬
+‫‏ فاده ‪ ۱‬ماده سو‪ oY:‬احاره اهرك با ‪3‬مھ سا کن او اجر دن وی" ساقط اوالز‬
+‫‏ او طه ری نافص وهه سا خر بر در‪ x‬ودر او طه‌لی | ولق او زره اجار او لبان ا‬
+‫دبلرسه دح وا ‪ ۱‬احاره اندر و ددر سه احر ‪ 2‬اله احاره‌ی قبول ايار ‪ 2‬اما‬
+‫‪‎N mae r, ae‬کت ‪ r‬احاره‌ی اشفا اندو نده ا حر دن ‪ 3‬دار یی فيص | اده ‪۹ ۳‬‬
+‫<‪‎‬تست ‪Sa mms‬‬
+           ‫ب ‪ 5 ۳9‬ات‪ ۱ 5‬سس ‪ 8‬مسج )‪‎n‬‏ ‪ :‬دی ‪ ۰‬ف‪TS a IT BNE ۶۰‬‬
+‫‏ ‪ 1‬اورا ‪ 37‬و باننده اولوب درت )‏ ( فصی »‪ ( 1 ( ۳‬فصل اول )‪ e‬مس سس ‪۷‬‬
+‫‏ اد ‪ 22 ۱‬سکنناسی ‪ 2‬او‪ ( ۰ ۱ e 1‬احاره عقاره متعلق مسائل باننده در )‬
+‫سے ‪E ۷۳ ۱ 1‬‏ ‪ ° Ke.0 ۹ ۲‬چ ‪ ۱‬آ ‪‎7 4 #‬ا ‪ i‬یی مان اندلید رل ‪ 7‬ا ‪9#‬‬
+‫امسق یا دکاننی اګنده امتعه و اشیاسی او لدییی جالده مار ابت اجاره یم‬
+‫اولوب آجر امتعه ‪ ۲ #‬واشیاسی محلیه اله خانه‌ی تسلیه حبور اولور ‪ 3‬ماده‬
+‫ا ‪ ۵‬احکی ذمین باخود هر ‪ 4‬دیلرسه | کك ‪ ۱ ۱ ۱‬آوزره دو د اد ا رار ی اسار |‬
+‫سے احاره ‪ 2 9‬او لور ‪ ۰‬وط قبل اس ذعرین اندو بده آحر دی ‪ 1 ۱‬راضی او لور‬
+‫‪“‎1 0‬ا ‪ mg ts‬ادسیه صد مقاب او لور ‪ 3‬ماده‬
+            ‫سس مسبس سس ص ورد ‪ 8‬اوله‌رق ارس ‪ :‬اند ه ا زارات ‪ 3‬آرده‬
+‫‏‪ NE‬ہاور ماده زرعك ادراکندن معبد م مات احاره منعصی اولك ار غك ادر ووا‬
+‫‏ دکان و حانه‪yA‬‏ ا ڪون او لدی ل‪ a‬احر مشلیی و ره‌رلد ار ض ‪ ۰‬ماده‬
+‫‏ شام ‪ eA۱‬اساعحاری ‪ 0‬او لوب کیت استعیالی عرفو ماد ه‌مصروف‌او (ور ‪"٩‬‏‬
+ ‫‪ ۱‬خاله ده کندوسی ‪ 9 8‬او له یلذیکی کی (سعه سیی دق و اه وهن و ضرر‬
+ ‫کنو رهءبه حك هر وع اش االه ‪ 1‬رضاسی او ادكه باه ماز ‪ ۱‬حیوان باغ‪-‬له‪.‬ی‬
+ ‫خصوصنده عرف ومادت بلده معتبر | وم‌عیدر ‪ ۰‬دکانك حکمی دځ ووجهله در‬
+ ‫‪ ۰۳۹‬ماده ‪ ۱‬منفعت «قصوده‌ی اخالل ادن شیاری‌باءق آحره عاددر‬
+‫‪The text on this page is estimated to be only 49.24%‬‬
+‫‪accurate‬‬
+
+          ‫‏ دکر منك حروی اعالءق‪ DN ۱‬ت ‪‎ASE A ۳۰‬ی ‪ ۱‬ا ا ‪ oR La‬جو ‪4 ¥‬‬
+‫‏ دك انكو صو ار نك و کونکار نك هیر و اصالجی ‪ 1‬ومکناه‪ e‬صاحبك او زره در‬
+‫عل اوالن شیر ‪ 9 4‬وناه تعلق سار ‪ 8‬او ان اسنام ‪ 3 8 ۱‬ی اول خانه‌دن |‬
+‫چبقه یلور ‪ ۰‬مک رکه اجار اتدیکی وقت اول خا ټڅ وحال اوزره اولوده ی رمش‬
+‫‏ ماز ‪ a۰‬ایسته اعد راضی ‪ 4‬او لش دك او مله صکرهدن نیمه ادرال اول ‪ 1‬ادن‬
+‫‏ ادس ‪ «۳۰‬اء ا اجر ‪ 4‬اد له تا رل آ جرا رااشدیکی دې‪ E‬و اکر ی کی و شار ‪1‬‬
+‫‏ کی ‪ 1‬اا جرد ‪ ۵‬وخلل نطرفندن شا لته ‪ ES9‬رات ار ‪ 21 ۱‬ی کرمیدییی اوط‬
+‫انس مصرق آحردن‌الفق ‪ 6‬مسر ی آحردن الور واصڪر انات ورو نی ر ‪ ۱‬يمك‬
+‫کی عر د مستأجرل؛ منافعنه عاند ایسد اوه پرشرط )"‪ ۳ ۳‬او وریہ ‪ ۳۳‬جر ایک‬
+‫جت رن رز ‪ REST CSN CSRS = SSK > <.‬مصمر قی آحردن اه من ‪1 1 13‬‬
+‫مرکا ‪ ۷#:‬هد ج‬
+           ‫مستأجر بر عقار ماجورده نا احداث ایلسه باخودافاح | ‪ | ۳‬دیکنه‬
+‫احاره‌نك اتضاسنده اجر حبر او لور ‪ ۰‬دترسته ‪ ۵‬اول نای باخود افای قلع اتدیرر‬
+‫‪ ۰‬ودیلرسه یت | از او اسون جوق اواسون وروت اقا ادر ‪٠‬‏ ‪ ۲‬ماده | مدت‬
+‫اجاره‌ده ترا ک ادن توز و طبراق وسورندینك و نطعمر و از الهسی ا اوزر نه در‬
+‫‪ ۳ ۱‬ماده ‪ ۱‬مس در او له مسه ‪ ۳‬ھر احعد له احارول ج ‪ ۱ 3‬اتدیره لور ( فصل‬
+‫انی ) ‪ ۱‬احاره" عروض حفنده در ) ‪ ۳۶4‬ماده و ‪ ۱‬کشا معالو مه احون دل‬
+‫«علو م مقابلنده السبه و اسلیر ‪ 6 ۱ ۱‬و چادر و اثالی منقوالتك احاره‌سی‬
+‫جا در ‪ ۰۳۵ "1‬ماد رکوسه بر محله کبقك اوزره الپسه اسآجار ابندکده اول | |‬
+‫‏‪e‬‏ هو تما کر یب ادر او لو بده آجر و ‪ / ۱ ۱‬هه همع که| ‪۱ ۲ | Pee‬‬
+          ‫‏ له ا رتك اعطانیی‪ a‬که کیت بده ځانهسنده کسه باخود هه | ‪۳‬‬
+‫الزم کلور ‪ 0۳ 4‬فاده ار کهشته کندو كيك اعون استهدار ایاد یکی البسدیی ‪6‬‬
+‫بسعه سنه کید بر هي ‪ ۵۳۷ ۲‬ماده ‪ 6‬حلیات البه کبیدر [ فصل ال ) احاره"‬
+‫حیوآن ححوزد ‪ ۵‬د ‪ 0‬ا ‪ ۳۸ ۱ ۱‬ماده ‪ 6‬معین بر حیوانی استکرا ابلك تیم‬
+‫اولدینی معينه قد رکو و رمك اوزره مکاری اله ك دی ‪# ۶‬چودر ‪ ۳۹ 1‬ماده ۽‬
+‫فالن محله قدر دو برمعین دا استکرا او لندیغی‌ضورنده ‪ 8‬کر داه وله بات الب‬
+‫لور انه ماخر عر ور ‪ ۰‬دبا مق وان لوز اة در بكر و دارسه ‪ 3‬احاره‌ی نقص‌ایلرو‬
+‫وحالد‪ :‬اوراه قدراوالن مسافدنك ‪ 1‬انعر سیادن حصه‌یی ‪ 4‬استه ای آخره و رر‬
+          ‫ماده فالن ماه شو دز وله كوتو رمات اوزره از از لق‌ار ‪TS EES: ۰‬‬
+‫‪ ۳2:‬صورنده حیوان ولده باب اولوب قالور ایسه بشته | حیوانه حمل هللا وی‬
+‫اول عله قدر کو تورمکه مکاری ‪ 1‬حبور او لور ‪ ۶۱ ۱‬ماده ‪ ۱‬العلى التعیین‬
+‫رحیوان اساجشاری حاز اوالز * فقط ‪ ۱ ۱ ۲‬ر در بعد العتد تن اولنو ده‬
+‫‏ اولدیعی او زره الع‪ PE‬مستاحر دی قرول ابر ا ای از ‪ 9‬جار او لور ‪ ۱ 8‬و ‪,‬ده‬
+‫امین ر بو عدن ‪ /‬ر ر داه زساخیار او ند قده ره و مطلق معار قه مصروف فد‬
+‫‏ ‪ 7‬او لور ‪ 1 ۱‬و مادت او لدی آوزره مکاری اله فالن اة قدر ‪ | 1‬اه اول‪DE‬‬
+‫کیسهیی اوراه ابصال د و اولور | ‪ ۰:‬ماده ‪ 1 :‬احاره‌دهستحاق وود کن بر‬
+‫‏ ا ‪ hS۹‬قطعه نك اله حد مسأفه یی ‪ ۱‬دعیجن اباك کف دکلدر ‪« ۰‬کر که اول‬
+‫‪ ۰  ِ5 1 ۹‬زره اطالق او غق او زره عرف او له باه وسند هد باخود عریستانه‬
+‫قدر دبوحیوان ات‪3 ۱‬‬
+          ‫اوادینی | ‪‎7 / 1 ie 1‬تع ‪‎1 1 1‬تسس سس ‪‎e‬سس بو ‪E 0 1e 7‬‬
+‫حالده شهر ده‌شعه اطالق او هه ق اوزره عرف ‪ ! 1 1‬الك سم او لیوب‬
+‫وارىله‌جق شر ناقصبه بافر ا ‪ 1‬تی الزم کلور ‪ ۰‬فقط شام لفظی بر قطعه‌نك‬
+‫‏ ماده ی سِ  ‪ofr2‬‏ حبوآن اکا ‪ 9‬ناه ریم ‪ ۱‬او لور‪Che‬‏ قدر‪ i‬اسعی‏ او لدیفندن‬
+‫‏ مس صن دتسصی حتهع وم فالن عله قدر دو برحیوان استکرا اولنوده اول‪E‬‬
+‫لك ا‪#‬عی ایکی بلده‪ +‬اطالق اولنور اولدییی نقدیرده هر ‪١‬‏ قنفیسنه کبدیلور‬
+‫ایسه اجر ثلی الزم کاور ‪ 9‬استانولدن جیه هدك برحیوان استکرا اولوت )ا ‪۳‬‬
+‫بوا اخود کوچك چامیم دو تصرح تلدینی تقد رده هر فنغیسنه کیدیلور اده انك‬
+‫سے )و جور ص دس سح [| اجر ءثل ولك الزم اولوز ‪« gr. r a‬سافهسنه کوره‬
+‫‪ 0‬ماد ‪ 1 ۱‬بر بلده هدل وان ار او لندقده و ا ‪ € ۱ ۱‬بلدهده‌ی خانه‌سنه قدر‬
+‫کوتورمك الزم او لور ‪ 010 ۲‬ماده ‪ ۲ ۹ ۱‬حل معیزه دك حیوان اسار ادن کید‬
+‫مکار نك ر اذنی او مده اول على تحاوز اده‌عن ‪ ۰‬و حاوز انندکده | صاغ یام‬
+‫صاحبته تسلم آیدجیه دل؛ اول حیوان‬
+           ‫‏ رحس ان سح ) وگو سم لد ضماننده اولوت کر)‪ OKT) RE‬ا ) ‪۳‬‬
+‫دهانده و کر ایند تلف او یه صعان الزم کاور ‪ ۵40 6 ۱‬ماده ‪ 6‬رل معنه قك اوزره‬
+‫دو دام ا ا ‪ 8 000‬نبتآحر اول جوان ال نشتد محله ا وکیدو ‪ ۱۵‬ووی )ی ‪ :‬اکچ‬
+‫حوان تلف أو اه ضام ن او لور ‪ 6‬مثال تکفور طاغنه كيك اوزره اسنصار اتدیکی‬
+‫‪ (og imn J‬حوان ( اله اسلیه ‪ 4‬کنسد وحبوان تلف او اسه‌صان‌الزم کاور‬
+‫ه ماده ( > ا ‪ ۳‬ر عل معسنه دو حوان اسار او لو بده اوراه کیدن ر‪geme as ۷‬‬
+‫‏‪ a‬ا * والر متعدد اولسه مستأحر ناسك سلو اتدیکی وللردن ‪۵‬ھ ر فنغيسله ا‬
+‫ي لور و یو وان صاحی ده ات ول ڏعراڻ ن اشک ن بستا جر ززا ردو مه انب‬
+‫هه و لدن کیدو نده و رت تلف اولدیغی صو رده کر بو بول‬
+‫ماده ‪ CR TTS | 4۸ ۱‬حیسوان‌صاحبنك‌تعیین اماش او لدیغی بولدن ت ی‬
+‫‪ HB‬ت کے ‪ D3 ۳‬مستا جر شو فدر مدت امحون اعجار ایلدیکی حیوای‬
+          ‫ار ‪ x ۱‬سس رمتسم سم سس ی < ‪(‎۲ ۷ A 0 ۰ ۱‬کب ‪at ۰‬‬
+‫‏ ‪ 1‬تلف او لسه ضصامن أو ‪ ۰:۹ ۱‬ماده فالن‪E‬‏ ا و ايدو ا بده دده‪ E‬ل‌مدندن‬
+‫آدم ك او زره دابه استکراه ی کے اولدیت یکی ‪ 2‬دیلدیکتی ند برمات او زره‬
+‫تعمی اا ا دق یرن ‪ ۰ 1‬ماده رکوب اون استکرا اولنان حبوانه بول وکلدیلدمن ‪۰‬‬
+‫ا و وکلدیلوده حیوان تلف اولسه صعان الزم کلور؛ ‪ 1‬لک ن و حالده احرت)‬
+‫الزم اوالز ‪ ۸٩) ۰‬‏( ماده‌ه باق ‪ ۱ ۱‬ماده ی فالن آدم ك و انتکرا اولنان حمو اه‬
+‫ومد ‪ 1‬ار کاب اوا نسه ماز ‪" 07‬وارکات او لو بده حیوان تلف او سه مان الزم‬
+‫کلور ‪ ۲‬ماده رسد دیلدیکتی ندرمك اوزره انتکرا ایلدیی داهه رت دو را کب او‬
+‫از و دارسه دشسعه‌سی ارکاب ادر ‪ ۰‬فط ڪر کندوسی عون و کرا" و هر وه‬
+‫و تاو ی ‪ ۹۱‬شمه سیی در سون هر کم زا لب او لور أده مراد ‪ 1‬لین و خصص‬
+‫ادوب ادن صکره (سش‪-‬هه سی ارات ‪ 1‬از ‪ 7‬ر رح ی و‬
+          ‫ماه = رکوت اجون رحبوان استکرا او لوده کيك نه ‪۱-۰۸ 4 ۰۰۳‬‬
+‫جکی ‪ ۱ ۱‬تعبین و دیلدیکی ندرمك اوزره دوک او له احاره ‪ 2‬قاسد او لور فعط‬
+‫فنل اح لعمین و بان او لو ر اله ند منعلت اولور ‪ ۰‬و وصورنده دجی هرک تعبین‬
+‫ادر ایسد ادن شد سی ارگ حوانه کے ایتناز ‪ ©0‬و ول اجون حیوآن استکرا او‬
+‫‏ تم ‪ .‬ومد و کات‪ E a‬قدفده معر را حفنده مف بلده معتر در و وه ماده وت و‬
+‫معدار ی بان بأخود اسار باه نمی ده رالحبوان نز اءستکر! او لندقده مقداری‬
+‫عرف ومادنه حول اولوو ‪ 4‬ماده اضر که شتا جر کر بحتوانی صاحیت اد متیر‬
+‫مرت ایده‌ماز و ضرت ادو ده اندتاشی حیوان تلف او اسه ضامن او لور ‪۵۵۷ £‬‬
+‫ماده ‪ ۱‬کرا حبوانی‌ضرب اعك اوژره صاحی ادن و ردیکی صو ر نده مه شا جر‬
+‫اعق صر وت تچ او الن ر شة اھ و یعس تس کے‬
+          ‫اوره و ‪‎Ez sm Rama sm Ras sD. ams SPN. 39‬ج ی ‪AS eren 3‬‬
+‫رنه صرب اه ‪ 2‬صاض‌یسنه اوره‌جق ‪‎| 1‬وا ر ضر ای ‪ ۱‬اوالن مو صعدن شوه‬
+‫رده باشنه ‪ 7‬او رهغله حیو ان تلف او لسه صعان الزم کاور | ‪ ۰۰۸‬ماده ‪ 4‬ول‬
+‫اجون | او لنان حیوانه باتمژه مأور ‪۹‬ه ماده ‪ 4 ۱ ۱ 8 ۱ ۱‬وکات نوعو معدار ی ذ‬
+‫‏ ای کرت میاه او‪A a‬‏ م دم)‪ A‬کرو بان اولنه‌رق حیوان | سلصار ‪ 2‬ج ‪ 3‬و‬
+‫‏ ‪ 2‬و بر‪Ss ELS‬‏‪ seen‬لندقدهمض نده| کا ‪ - 3 ۹‬ود ادن دهااهون‌او ل‌قدر سے‬
+‫لوع وك د وکلدله پلور ‪ ۰‬اما مضرتی ر دها زناده اوالن شی و کلدیله‌من مثالر‬
+‫کیسه بش کیله بغدای و قك اوزره‌استکرا ایلدیکی ال کر کر کندوسنكاو لون‬
+‫وکرلء بشقهسنك‌اولسون | وهر قنغی نوعندن اولورسه اولسون بش کله‬
+‫‏ ‪ 4‬دج وکلده اور ‪ 1 :‬اما بش کله ار به وکلقك‪ Eg‬بفدای ‪ 3‬وکاد ه یلدیکی کی‬
+‫‏ ‪ 5 ۱‬حرو انه ف که بغدای و کلده‌من ته ‪ ۰‬کم وز قبه موق ‪ :‬و ك‪Be E O ETE‬‬
+‫اوزره است‌کرا اولنان حبوانه وز فه ؤر "‪ 8‬وکلدبلهمدیکی کی | ‪ ۵7۰‬ماده کرا‬
+‫‏ اوزر نه در ‪ Ce3 8‬حیوانندن وک اندبرمك‬
+           ‫نت |“ ماده ‪ 3 ٤‬ک جر ي وی ‪6‬ر ‪ > ‌2‬رت وا مهتم ت مأجور ‪۱۷۰‬‬
+‫فعه‌سی > ر آوژر نه‌در بقل شیک ‪ ۱‬اولنان بار کر أ علق وتو می صاحی |‬
+‫اوزر نه‌در فقط انك اذى اولقزن مستاجر حیوانه م مسر (ب حرحی ار ر و‬
+‫بررالسه در عدر صکر ه صاحدن اه سیی اله‌ماز ‪ ۱‬فصل رابع ( ‪ 4‬ر اجار ادفي‏‬
+‫و سم ‪,‬وسم ات شق ق د کے‪).‬‏ ماده ی سحو ا بت خی“‪ ( e6‬سانند ددر‬
+‫‏ خدەت بااحرای صنعت اون باب ثاندنك فصل تالشنده بان او لندیعی‪: f‬کے‬
+‫اوزره مدت سانله باخود درک ر صورنده ‪ ۵‬على تعيين ايله آحاره" آدبی و ‪۳‬‬
+‫ماده حم ‪ ۰‬رص ‪ 2 ۱ 2 1 7‬احرت معاو له ادل ر ر “عص ر مس دیا طلی ‪ ۹‬او‬
+‫زر نه اول کچ حد من اند" (د‪ ۵ .‬احرت اله خم ‪ 1‬ار ودن امج ع ای ‪ ۰‬فا اوً ‬
+‫برشی اله‌ماز ‪ 1 7‬ماده ‪ ۴ ۱‬ده بر صد معد ار سان اکبه رل فالن ایشی‬
+‫کورسکًا ‪ ۱‬کرام اندرم دوب اودجی افای خدمت ایلسه اجر ‪.‬ژله مسق اولرر ‪6‬‬
+‫‪ 2‬کک ب ‪4‬‬
+           ‫‏ ماده اجر تمه او‪o9 5 ۳‬‏ یس سر چم ‪CT۳ ۱۷۱‬‏ بح یت سول‪G-‬‬
+‫متسین ن عله ادام او لندقد هکو نده‌لکی معالو م لحه احرت معلو مه ود کل‬
+‫السمه |> رل ‪ ۱‬و بریلور ‪ ,‬وکا ويال اصء_اذن معامله اری دی ‪ 4‬وحهله در‬
+‫ماده ‪ : 1‬تمادن العل العبین ر ی و رمك اه زره اجر اله عقد ثال ‪ ,‬تا ر نه کل‬
+‫یک شو ود زه کون حدمت ابت ‪ 1‬بکا ‪ 8‬حەت او کوز النو‪ .‬رە د سے او کوژ اعط‬
+‫ای ‪ 8‬الزم قوت احرءثل از زم کاور ‪ ۰‬وول مادك ازل ‪ 7‬اوزره اله ایاق او ژره‬
+‫سوت ‪١‬‏ا اسلضصاری عا والسه‌نك نصل او لهحخی و صف ولعر زف اوا‬
+‫‏ ماه | خد‪‎oY‬اجکی ‪ n TA RD‬عدیعی ‪ 0 :‬اعد برده او سط در ی الزم او لور‬
+‫پم ‪۸ 2‬ه ماده ‪‎1 ۱‬ده ما ‪‎mm‬مه به خارجدن ور اش اوالن ‪ :‬ین مر اجره سوت‬
+‫‪ ۱‬احاره او لند وده احر ما ل الزم او لور ‪ ۱ ۱‬بر عا باصذعت تعنهی امجون‬
+‫استاد استعار اولندقده | کر مدت يان او لذور | ریه احاره مد تب او زر نه‬
+‫منععد آو اور‬
+           ‫ی استاد تعلو حاضر ومهیا و ولق اله احر ‪ 4‬ق | ‪ 1‬سا ‪AL dS ۹ ۲‬‬
+‫در تعز اون و انون واکر مدت ‪ 0‬اولز ایسه احاره قاسد اولرق منعقد اولور ‪۰‬‬
+‫وصورنده شا کرد تمل الدرسه استاد اجرته کی ولور وا ت ا ‪۹‬ه ماده ره ‪ 5‬او‬
+‫‏‪SAK: RE‬‏ حو ق صنعت او ‪ x51‬غلیی صت عت او کر اون اوس ته به‬
+‫ردن‌احرت مطالبه اهار عرف وعادت بالدهنه اسه اکا عل و ‪ ۲۰ 4‬ماده بر فربه‬
+‫اهالیسی برخواجه باخود امام یاموذن اسار ‪.‬دوب انار دی افای خدمت ابلس‬
+‫هارا جرتلریش اول قربه اهالیسندن الورار ‪ -‬مراد بالتفس عل اك یعییکندو‬
+‫ابشلك اوزره اسنحار اولنان اج رکندو پر نله لعف سدح نی هو لالنه ماز کچ ا‬
+‫‏‪e‬‏ برجیه ی شو ودر و شه درز ار اوزره بازاراق اتد کده جوز را ا آخرء‪E‬‬
+‫دیکدیره‌میوب کندوسی دیاماث الزم کاور و آخره و روت اھ اخره احرت أرط‬
+‫‏ ک‌ ‪ ۳‬کی ی ‪١ ٩۹‬‏‪ A‬و ‪‎Rams -2‬کرد ‪‎¥ Sez‬ده ‪ ۱ ۱۷۲ ۱‬ی ‪ 4‬م(اعدکاری حا‬
+‫‪ ۳‬مسج مسب ر ‪ - ۰ ۳‬رس ‪ )2#‬حح ‪.‬اک ی ‪‎ang: E ۳ AE PDE 44‬وج ‪~o‬‬
+          ‫‏ او‪ ES‬ا یکدی تقد ده تلف اوا ‪ 1۳‬را و ‪ ۷۲‬ماده ‪ 1‬سل ارق ‪xi / 1‬‬
+‫لنديعی صورنده اج رکندو برنده | بشعه‌سی داورّ  ‪ 6۷۳ ۲ ۳‬ااه ‪٤‬‏ ‪ 1‬و ‪ 2‬اجره‬
+‫و ى باب د ‪ 4۶‬ی اطال قدر مار بر کیسد درزی ه بالذات باخود کندول دو تشد‬
+‫‏ وله اشندکده درزی‪ 1 3 d‬اقکسز ‪ ۷1‬شو قدر غر‌وشه و جبدی دىك دنو بده‬
+‫اتی قلفه‪-‬سنه پاخود دیکر بر ‪ [ ۱ ۱‬درزیه ‪ ۳۳‬احر مسا ره مس ج ق او لور ‪۰‬‬
+‫‪ ٠‬للت تواپمندن | ولویده اجبر‬ ‫ولال | تمد جه تلف اولسه ضامن اولز ‪ ۷ 0‬ماده ‏‬
+‫او ژر نه شرط قلفیان هر نه او اور اسه او لسون ونده‌عفو عادت بلده ‪ ۵‬اعتما‬
+‫راولنور الك درزنك اولق اوزره عادت اولدیتی کی ‪ ۷۰ 1‬ماده بوک خاه ‪ 4‬ادحال‬
+‫اعك جال الزم او لوب اما حلنه فزعق انك اوزرنه الزم دکلدر ‪ :‬وز نت رن ؟ نت‬
+‫سرب ؟ (مست سر زیت سس پو مس ی ‪ %‬إا وک اوست قانه جیقارمق و‬
+‫‏‪ SRST‬ذخیره‌یی انباره ‪ ۷ 1‬دوک كت چاالك ور‪:‬ق دکادر رس ی وم ی وه سم‬
+‫نا‬
+          ‫‏ سس ؟ سم ا ‪a Ream rs۵‬‏ تسوا‪SR (Ras‬‏ > (زوست‪1 1۷ SF ۱‬‬
+‫اجبره ك و پرمك متا تحر الزم او داز ‪ Fa‬سیر ‪ soa ew‬ورسحه( کم ‪ ۴‬ب ‪ 6۵۷‬ا‬
+‫مک رکه عزف ‪ 3 1‬رده اوله | ‪ 5‬ماده پر دالل بر مال کزدرو بده صا تمد پمده‬
+‫صاعتی صاندفده اول دالل اخرت اله‌ماز و دیکر ر دالل صاندبغی تقدررده اجرت‬
+‫داللیی اعال اي دالل ف ای د د ہن یسح الوت او دکیسی ر ی الهماز ‪۵۷۸‬‬
+‫یز)‏ سس‪ Rms‬ماده بر کهسه مالنی دالله ویروب شو قدر غروشه صات‬
+‫سس د رد کده دل ادن زباده ‪ 4.‬صانسه ازول زناده دجی مال صاحاك اولوب‬
+‫‏ رشیی‪ .‬الهماز بعده دالل داللیه دیق اد قد تصکره سکن‪ E‬دال احرت له م‌دن‬
+‫حقو بده ‪ ۱۶ ۳‬د ټی > ‪٠‬إ‏ مبيعى السه یاخود عيب ايله «بیع رد اولئسه‬
+‫داللیه‏ اسزداد اولندماز ‪ 2۸۰‬ماده ‪ ۱‬بر سه نك ترالسند‌ی اکن نمك اوزره‬
+‫قدارینی |) شسو قدر ‪ 3‬غروشه اسلصار االش اولدینغی اوراخیار | کینك بر‬
+‫‪:‬دكار ی حالده طولو باغغاه باخود بشفه ر ا ا صك وجو مو مو ‪0 ۱ ۱۳‬‬
+          ‫فضا ظهوریه أ کنك ماعدامی تلف اولسه اجر ادن ‪ ۱‬امد کار یا ‪۷‬‬
+‫کنات حه سنه اصابت اندن»عدار ی اله باوب ‪ 6‬بافیسی اله‌مازر ‪ ۱ ۱‬ماده س‬
+‫‏ احاره أده یلدیکی کی و له جا و او لور باخود‪ e‬وت ایا خسته او لد قده یه‬
+‫حوحقی انك مە سى احار ‪ ۵‬اده اور سم ` ( باب سابع ) ‪ ) 3‬عاد ا لععد ‪۱1‬‬
+‫و ارا و ظ ‪ ۳۹‬و صالحبلر‪ ( ( 7۷ ,‬دار او لوب اوج فصل حاو در ) ( فصل اول ) ‪۱‬‬
+‫سل ا هند د در ( ‪ ۰‬االز و باہو ای اسنهه راغ ابلر | اسرد دسر صع دج ‪۱ 1 3‬‬
+‫‪۱‬‬
+          ‫ست سس ؟] ر ‪ ۱‬ول لش_‪) . (-‬ب یراب کک سسسی؟( ‪۱۷۳۹‬‬
+‫‏ ومسقرا دنده‪a 2 ۰ 3 €.‬‏ فدر ما حور له ‪+‬تصار ‪ EE۳‬ات اه و مسافه نك‬
+‫طورهق اوزره مستا جره لس ای الزمدر ارت و در عدت ا اد اوزره ر ص‪۹‬‬
+‫اساعار ابن دکدہ اول مدت ظږفنده باخود نز بی مات رو[ ‪.‬اھ کیا ‪ ۲ 29‬یه ات‬
+‫‏ ا ا کر ے‪٥‬‏ کا چ هر ‪ ۸‬ماده ‪ ۳۷ ۱‬ل ر علك عقارییی اګنده‪ E‬ی ا ال بده کندو‬
+‫کندو ال و الد ‪! ۱‬ار شش فار ا تسلم | عدگد | الم مک ‪ : 3‬اول عالی دی‬
+‫‏ ‪ 0 2‬له ا اسا یی‪ER‬‏ ‪ 1‬احر خانه ی‪ E‬مستاحره صاعش اوله ‪ ۵ ۱ ۲‬ما ه ‪۱‬‬
+‫‪۵‬ء ودای ‪ 1‬ر او طه یی تہ ‪-‬اے أا او طه كت احازءدن ‪ 1‬خصه‌سی معداری‬
+‫‏ د ی ا ‪ 5‬حم در ‪ ۰‬و ا احر الحم خاأنه ی‪ E‬باقط اولزر ‪ ۰‬ا و أ ‪ ۰ ۶ ۰‬سم ‪۴ ۳‬‬
+‫‏‪ A SS‬کل و اسلم ادرسه احاره الزم او لور (عی ‪ 1 ۱ 1 7‬سم ری ری ‪Ge: ۷‬‬
+‫رحس ات سس | رس وت توص هو رت داح و ومد حور‬
+           ‫فصل ای ( ‪ 8‬ا افد نك ما جورده تص‌فرنه دار در ) ‪ ۸۰ ۱‬ماده ‪٠‬‏ ( ‪3‬‬
+‫جور عقار اسه مسا جر اتی فب اللض آخر ی ی | ایده‌یلور ‪ 9‬اکر منعو ل‬
+‫اسك ای هه ‪ 1 | 0۸۷ 08 ۱‬وس استعیال و اتفاعده ھ ماوت او (دیعی‬
+‫‏ ‪bE,۱‬‏ ماده [ اجار" فاسده اله‪ oA $i‬محوری |[ مستاجر لسه‪ 4‬سنه اکرار و‬
+‫‏ ماده ‪ 3‬ااه طاق عدت‪o۸4‬‏ هه اله احار اه جار اولور‪ O‬والن ‪ ۳‬ا ‪ ۳‬بعدالقبض تا‬
+‫‏ تکار لسته سنه اول‪ e:‬معلو مه اوزر نه رجه احاره" الزمها له اڪار اتد کدن‬
+‫مدای اجار ۾ ایلسه احاره " نامه باقد و معتم او الز | ‪ ۹3‬لف ‪ :‬ا“ اجرك اذنی‬
+‫اولشزن اجر مأحوری صاسسه ‪ ۱‬تام حتند ه بع نافد اوالز السه‌ده بایع اله‬
+‫‪‎a ۰. 4‬جرا تمهت تما می ‪ N:‬مشر ی سنده نافذ اولور‬
+           ‫ہی مت احاره‌نك امصاینده مسر ی توت ‪ ۳‬از اوله‌رق المقدن امتناع‬
+‫آیده‌من م‪ 1‬وروت احاره‌نك افصات_ندن معدم سم ی بالعدن ‪ 1‬مسرعكث‬
+‫لسلینی مط لے اندو بده تسای عکن او لددیی ‪ ۱ ۲‬چیه سین د ي ‪ 4‬ابلیه و‬
+‫احکر مستاحر | کن ‪ 1‬روجه این و و مش اولدنعی دل ‪ ۱‬استفا ' ایی أله‬
+‫‏ اش‪E‬‏ اعدن ‪ ۳‬تسلم از ‪ 1‬اسه حق دی‪ E‬واصتل اولد اجه ‪ 1 1‬وا وی اسدہ‬
+‫‏ و ر‪ET‬‏ ‪ 2‬ماننده‌درِ  ‪ ۱ ۱‬واده اجار مك او وید) ‪ SE EEG‬او لور | رصت ‪۲‬‬
+‫اوزرندن ‪ ۹۲‬پاده احاره‌نك انمقضاءندن و یا ر ارثق مأجوری ِِس آبده‌من و‬
+          ‫ای وس تاو ایو ‪ ۳‬د ماده ‪ ۱‬احاره نقضی او لویده آجر ‪9 ۱ ۱ ۱۷۹‬‬
+‫‏ ار ال اوزرنه الزم‪ FE‬مالنی کی اد کده شا ‪ ۱۵‬دی تساج اعم الزمدر ‪ 54‬ماده‬
+‫اولیوت احارهء‌نك انقتضاسنده مأجورك اخذی آجر ‪ 0۳۹‬تارمن معي از لرفده‬
+‫اب و اروب حالەسی تسل اعك ا ‪ ۱‬کدلك فالن حله‌قدر رحیوان ساعار او‬
+‫‏ حالده ا ار ودی وتتعی ری‪ E‬لندقده صاحی وب حیوانی الق الزم کور بووین‬
+‫‏ اوزره‪ e‬اولعسرن دا دنده اول حبوان تاف اولسه ضامن اوالز اما برحل معیندن‬
+‫‏ اول محله لوئور‌سی الزم کاور واوراه کوتورميهرك کندو‪ E‬اسلصمار اعش‬
+‫‏ کے ‪ a RSE۳ 0‬خالهسنه کوتوروب طوئسه وحیوان اوه ضام اولور ‪6 64٩‬‏ ماده‬
+‫مر ي اجر او زر هدر عم تمعن وم‌حتی ومشه ی ومد هو رد ی ی ‪5 ۲‬‬
+          ‫‪ ۱ ۱‬مابات ) باب امن ( | ‪‌"1 ۷ eS ۷ 71 9 ۳ 0 REE. eG E TRESS‬‬
+‫ماده او او اوج و خاو زد ‪ ( 5‬صعانات بانده اولوت اوج فصبی حاویدر ) ( فصل‬
+‫اول ) ) كیان و حونده در ( ‪ - ۲‬ماده رکیسد برمالي صاحنك اف اولزن‬
+‫اسنسال اعش ‪ 0‬عصب قسلندن او هرق منافعیی او دهم ‪ 2‬ازم ‪#‬ز ‪ ۱‬ووا ‪1‬‬
+‫و وف بامال اند ‪ ۵‬رازن و معد لالستغالل ‪ 1 ۱‬اله ی مالک وعفد او لدنیی ا‬
+‫‏ ود احاره‪a E E‬‏ دجم اکر ھ ‪ 4‬الزم او لور ‪ ۱‬ا بر مد ‪ r۸ 2‬صمان منفعت‏‬
+‫اعکسزن ‪ ۱‬فلس ‪ ۸‬ارت و سی الزم کار فط اول خانه وقفك بارصغیرل مالی‬
+‫‏ ‪ 8‬حالده‪ny‬‏ ااه ‪ ۱‬وا ‪ ۳#‬ل‪ i‬ایسه كرك ‪ 1 1‬بل مك و د وک ‪ 2‬دك ھ رحالده ‪0‬‬
+‫‏ ‪ ِ۶۱‬ڪ‪ e‬نه اچر مثل الزم او لور ‪ 1‬وکذا ‪ ۰‬ا‬
+         ‫مس یر هه ند تن آلوبده رمدت فولالنسه اجر مثلتی‌و برسی الزم‪.‬‬
+‫کاور ‪ 6۹ ۱‬ماده ماد منت رد استعمال اولنان مال معدلالستفالل اولسه ‪ 2‬دی‬
+‫صعان منفعت الزم کار | مثال برمال مش رکی شریکارندن بریسی دیکر‬
+‫شریکنك ادق او لقسزن رمدت مستقال تصرق واستهال ایلسد ملکمدر دو‬
+‫‏ نات اجر‪ IT‬است»ال المش اوله‌حغی جهنله معد لالستغالل او اسهد دک‬
+‫تن اله ماز ‪ ۸ ۱‬ماده تأویل عقد ابله استعمال او لنان مال معدلالستغالل‬
+‫اولسه ‪ /‬ای اولعسزن رنه رم مشنری د رمدت | تصرف دوب احق ‪:‬دیکر شر‬
+‫‏ دکان هر هدر معد الر‪ N‬یکی بعد احازت و رمسهرل حصهستی صیط‬
+‫ستغالل اسه ده حصه‌سنك اعرئیی مط سالید ات زرا مشزی و تاو ‪:‬ل عقد ‪7‬‬
+‫) یال اغش‬
+           ‫مس تس وی کوت | ول خر ابله مشنز ی رمدت صبط وتصرف اش‬
+‫دکدن صضکر شمه ر ار منه مسق حبوب ‪,‬غك السات ك واطکم مشر دن ا‬
+‫‏ اون احرت تامله رى الق زرا ا ‪ ۱‬عّمد واردر ‪ ۹۹‬ماده رة‪ E‬سنه فشر بنك مدت‬
+‫رضفزای ولبسنك ادن ر ارام ابلیته بالغ اولدقدة خدەتاك احر مثلن الور ‪٠٠‬‏ و‬
+‫فوت او لسه ورهسی دج اول مدنك احر مثای اول ‪ ۲‬تردن له یاورار ‪ ( ۱‬فصل‬
+‫الي ) اراد ای ‪ ۰۰ ۱۳‬ماده ‪ ۰‬عقد احاره کر ‪ 0 1‬او لشونو ترا کے او لسون ا‬
+‫رده ما زر اهانندر ‪ ۱ ۱‬اد ‪ ۱‬مأجور اکر مستاجردنده تلف اولور ایسه مف اجر ‪۷‬‬
+‫تع داسی باتقصیر ی وبا خود مذو نتنه ال ی او لد خه ‪ | 6‬صعان الز م کلز ‪۱‬‬
+‫‪4‬‬
+          ‫ماده ‪ ۱‬ان اناد تاجرو تلف وله اعود یه ‪ 6‬نقصان کلسه ‪AF ۲‬‬
+‫مستأجره ضعان الز م کاور مثال ستاجرکرا حیوانق اوروت اولدرسه باخود عتف‬
+‫| وشدت اوزره سورهکله حبوان تلف او دة قعتیی‌ضاهن او لور اه ستاأ جر اه‬
+‫از اد ی تعدی او لوب وندن واد م ادن ضرر وخساری ضامن اولور مثال اساجار‬
+‫هی‌ادت ناسه حالف اوله‌رق ‪ 8‬استعمال اندویده فرسوده اولسه‬   ‫اتدیکی البس ‌‬
+‫امن اولور رز کار رده ی اذدییی رده ز اده اش ‪ €‬بافسندن تاشی حردق‬
+‫‏ تمقصیر ی یا و‪ ET‬ظهورله ناله حر ق اواسدضامن او لور ‪ 6‬ماده ‪ 5‬و هس‬
+‫تلف ‪ 8‬اولسه باخود فعتذه نقصان کلسه مان الزم کاور و ار وان بای وش ر‬
+‫‏ یبماز مس الحم‪ a LD r SD a N‬نده‌صالیور له ضايع او لسه ضامن اولور‬
+Welcome to Our Bookstore - The Ultimate Destination for Book Lovers
+Are you passionate about testbank and eager to explore new worlds of
+knowledge? At our website, we offer a vast collection of books that
+cater to every interest and age group. From classic literature to
+specialized publications, self-help books, and children’s stories, we
+have it all! Each book is a gateway to new adventures, helping you
+expand your knowledge and nourish your soul
+Experience Convenient and Enjoyable Book Shopping Our website is more
+than just an online bookstore—it’s a bridge connecting readers to the
+timeless values of culture and wisdom. With a sleek and user-friendly
+interface and a smart search system, you can find your favorite books
+quickly and easily. Enjoy special promotions, fast home delivery, and
+a seamless shopping experience that saves you time and enhances your
+love for reading.
+Let us accompany you on the journey of exploring knowledge and
+personal growth!
+
+
+
+
+                     ebooksecure.com
+
